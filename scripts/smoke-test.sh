@@ -14,7 +14,7 @@ done
 
 # 1. Frontend page
 curl -fsS "$BASE/" | grep -q "ShopStack" || fail "frontend page loaded"
-pass "frontend page theek hai"
+pass "frontend page is okay"
 
 # 2. Products ki list (kam az kam 6)
 count=$(curl -fsS "$BASE/api/products" | grep -o '"id"' | wc -l)
